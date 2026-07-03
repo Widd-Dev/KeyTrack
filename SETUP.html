@@ -1,0 +1,449 @@
+<!-- ====================================
+     INSTALLATION & SETUP GUIDE
+     ====================================
+     Panduan lengkap setup KeyTrack UNUGHA -->
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KeyTrack UNUGHA - Setup Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #14532D 0%, #1a6b3a 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        .section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .section h2 {
+            color: #14532D;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #14532D;
+        }
+        
+        .section h3 {
+            color: #1a6b3a;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+        
+        .step {
+            margin: 15px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+        
+        .step::before {
+            content: attr(data-step);
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 25px;
+            height: 25px;
+            background: #14532D;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+        
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            color: #e83e8c;
+        }
+        
+        .code-block {
+            background: #f4f4f4;
+            border-left: 4px solid #14532D;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+            overflow-x: auto;
+        }
+        
+        .code-block code {
+            background: none;
+            color: #333;
+            padding: 0;
+        }
+        
+        .note {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        
+        .success {
+            background: #d4edda;
+            border-left: 4px solid #28a745;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        
+        .error {
+            background: #f8d7da;
+            border-left: 4px solid #dc3545;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        
+        .table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        
+        .table th {
+            background: #14532D;
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+        
+        .table td {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .table tr:hover {
+            background: #f9f9f9;
+        }
+        
+        .checklist {
+            list-style: none;
+        }
+        
+        .checklist li {
+            padding: 8px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+        
+        .checklist li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #28a745;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔑 KeyTrack UNUGHA</h1>
+            <p>Setup & Installation Guide</p>
+        </div>
+
+        <!-- Persiapan -->
+        <div class="section">
+            <h2>1. Persiapan Awal</h2>
+            
+            <h3>Syarat Sistem</h3>
+            <ul class="checklist">
+                <li>XAMPP (Apache + MySQL + PHP)</li>
+                <li>Web Browser modern (Chrome, Firefox, Edge)</li>
+                <li>Text Editor/IDE (VSCode, Sublime, dll)</li>
+            </ul>
+
+            <h3>Download & Instalasi XAMPP</h3>
+            <div class="step" data-step="1">
+                Buka <code>https://www.apachefriends.org</code>
+            </div>
+            <div class="step" data-step="2">
+                Download versi terbaru untuk Windows
+            </div>
+            <div class="step" data-step="3">
+                Jalankan installer dan ikuti petunjuk
+            </div>
+            <div class="step" data-step="4">
+                Pilih folder instalasi (default: C:\xampp)
+            </div>
+        </div>
+
+        <!-- Setup Project -->
+        <div class="section">
+            <h2>2. Setup Project</h2>
+            
+            <h3>Copy Project ke XAMPP</h3>
+            <div class="step" data-step="1">
+                Buka XAMPP Control Panel
+            </div>
+            <div class="step" data-step="2">
+                Klik "Start" untuk Apache dan MySQL
+            </div>
+            <div class="step" data-step="3">
+                Navigasi ke folder: <code>C:\xampp\htdocs\</code>
+            </div>
+            <div class="step" data-step="4">
+                Copy folder <code>keytrack-unugha1</code> ke sini
+            </div>
+
+            <h3>Verifikasi Struktur Folder</h3>
+            <div class="code-block"><pre>C:\xampp\htdocs\
+└── keytrack-unugha1/
+    ├── assets/        (CSS, JS, images)
+    ├── auth/          (Login & logout)
+    ├── config/        (Database config)
+    ├── database/      (SQL file)
+    ├── includes/      (Reusable components)
+    ├── pages/         (Main pages)
+    ├── index.php
+    ├── login.php
+    └── README.md</pre></div>
+        </div>
+
+        <!-- Database Setup -->
+        <div class="section">
+            <h2>3. Setup Database</h2>
+            
+            <h3>Method A: phpMyAdmin (GUI)</h3>
+            <div class="step" data-step="1">
+                Pastikan MySQL sudah running di XAMPP Control Panel
+            </div>
+            <div class="step" data-step="2">
+                Buka browser: <code>http://localhost/phpmyadmin</code>
+            </div>
+            <div class="step" data-step="3">
+                Login dengan username: <code>root</code>, password: <code>(kosong)</code>
+            </div>
+            <div class="step" data-step="4">
+                Klik tab "Import"
+            </div>
+            <div class="step" data-step="5">
+                Pilih file: <code>keytrack-unugha1/database/keytrack_unugha.sql</code>
+            </div>
+            <div class="step" data-step="6">
+                Klik "Go/Import"
+            </div>
+
+            <div class="success">
+                ✓ Database dan tabel akan otomatis dibuat dengan data contoh
+            </div>
+
+            <h3>Method B: Command Line</h3>
+            <div class="code-block"><pre>cd C:\xampp\mysql\bin
+mysql -u root < C:\xampp\htdocs\keytrack-unugha1\database\keytrack_unugha.sql</pre></div>
+        </div>
+
+        <!-- Konfigurasi -->
+        <div class="section">
+            <h2>4. Konfigurasi Aplikasi</h2>
+            
+            <h3>Edit Database Connection</h3>
+            <div class="step" data-step="1">
+                Buka file: <code>config/koneksi.php</code>
+            </div>
+            <div class="step" data-step="2">
+                Verifikasi konfigurasi:
+            </div>
+
+            <div class="code-block"><pre>define('DB_HOST', 'localhost');     // Host database
+define('DB_USER', 'root');          // Username (default: root)
+define('DB_PASS', '');              // Password (default: kosong)
+define('DB_NAME', 'keytrack_unugha'); // Nama database</pre></div>
+
+            <div class="note">
+                💡 Jika menggunakan password MySQL, ubah <code>DB_PASS</code> sesuai password Anda
+            </div>
+        </div>
+
+        <!-- Testing -->
+        <div class="section">
+            <h2>5. Testing Aplikasi</h2>
+            
+            <h3>Akses Aplikasi</h3>
+            <div class="step" data-step="1">
+                Pastikan Apache dan MySQL running
+            </div>
+            <div class="step" data-step="2">
+                Buka browser
+            </div>
+            <div class="step" data-step="3">
+                Navigasi ke: <code>http://localhost/keytrack-unugha1</code>
+            </div>
+            <div class="step" data-step="4">
+                Anda akan otomatis diarahkan ke login page
+            </div>
+
+            <h3>Login Demo</h3>
+            <table class="table">
+                <tr>
+                    <th>Field</th>
+                    <th>Value</th>
+                </tr>
+                <tr>
+                    <td>Username</td>
+                    <td><code>admin</code></td>
+                </tr>
+                <tr>
+                    <td>Password</td>
+                    <td><code>admin123</code></td>
+                </tr>
+            </table>
+
+            <div class="success">
+                ✓ Jika berhasil login, Anda akan melihat Dashboard
+            </div>
+        </div>
+
+        <!-- Troubleshooting -->
+        <div class="section">
+            <h2>6. Troubleshooting</h2>
+            
+            <h3>Database Connection Error</h3>
+            <div class="error">
+                Error: Could not connect to database
+            </div>
+            <p><strong>Solusi:</strong></p>
+            <ul>
+                <li>Pastikan MySQL service sudah running</li>
+                <li>Check password di config/koneksi.php</li>
+                <li>Pastikan database sudah di-import</li>
+            </ul>
+
+            <h3>Halaman Blank</h3>
+            <div class="error">
+                Halaman menampilkan blank/kosong
+            </div>
+            <p><strong>Solusi:</strong></p>
+            <ul>
+                <li>Buka browser console (F12 → Console tab)</li>
+                <li>Cek error message di console</li>
+                <li>Check PHP errors di XAMPP log</li>
+                <li>Pastikan semua file sudah di-copy dengan benar</li>
+            </ul>
+
+            <h3>Chart Tidak Muncul</h3>
+            <div class="error">
+                Grafik di dashboard tidak menampilkan
+            </div>
+            <p><strong>Solusi:</strong></p>
+            <ul>
+                <li>Check internet connection (Chart.js dari CDN)</li>
+                <li>Buka browser console dan cari error</li>
+                <li>Refresh halaman (Ctrl+F5)</li>
+            </ul>
+        </div>
+
+        <!-- Pengembangan Lanjutan -->
+        <div class="section">
+            <h2>7. Pengembangan Lanjutan</h2>
+            
+            <h3>Integrasi Database ke Halaman</h3>
+            <p>Untuk mengganti dummy data dengan data dari database:</p>
+            
+            <div class="code-block"><pre>// Query data dari database
+$query = "SELECT * FROM users WHERE status = 'Aktif'";
+$result = query($query, $conn);
+
+// Loop hasil query
+while ($row = $result->fetch_assoc()) {
+    // Display data di tabel
+}</pre></div>
+
+            <h3>Tambahan Security</h3>
+            <ul>
+                <li>Ganti MD5 password dengan password_hash()</li>
+                <li>Tambahkan prepared statements untuk query</li>
+                <li>Implementasi CSRF token di form</li>
+                <li>Validasi input server-side</li>
+            </ul>
+
+            <h3>Deploy ke Production</h3>
+            <ul>
+                <li>Upload ke web hosting</li>
+                <li>Update database host dan credentials</li>
+                <li>Set file permissions (config: 644, uploads: 755)</li>
+                <li>Enable HTTPS</li>
+                <li>Setup backup database regular</li>
+            </ul>
+        </div>
+
+        <!-- Support -->
+        <div class="section">
+            <h2>8. Support & Resources</h2>
+            
+            <h3>File Dokumentasi</h3>
+            <ul class="checklist">
+                <li>README.md - Overview dan panduan lengkap</li>
+                <li>Database schema - Struktur tabel dan relasi</li>
+                <li>Code comments - Komentar di setiap file</li>
+            </ul>
+
+            <h3>Tools yang Berguna</h3>
+            <ul>
+                <li>PHPMyAdmin - Manajemen database</li>
+                <li>VS Code - Code editor</li>
+                <li>Postman - API testing (jika ada)</li>
+                <li>Chrome DevTools - Frontend debugging</li>
+            </ul>
+        </div>
+
+        <div class="footer">
+            <p>KeyTrack UNUGHA v1.0.0 | Universitas Nahdlatul Ulama Al Ghazali Cilacap</p>
+            <p>Setup guide terakhir diupdate: Juni 2024</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,49 @@
+/* ====================================
+   PEMINJAMAN & PENGEMBALIAN STYLES
+   ==================================== */
+
+@import url('./users.css');
+
+/* Custom styles untuk halaman peminjaman */
+
+.form-section {
+    background: white;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: var(--shadow);
+    margin-bottom: 30px;
+}
+
+.form-section h5 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    font-weight: 600;
+    padding-bottom: 15px;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Fine calculation */
+.fine-info {
+    background-color: rgba(255, 193, 7, 0.1);
+    border-left: 4px solid var(--warning-color);
+    padding: 15px;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+.fine-info h6 {
+    color: var(--warning-color);
+    margin-bottom: 10px;
+}
+
+.fine-amount {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--warning-color);
+}
